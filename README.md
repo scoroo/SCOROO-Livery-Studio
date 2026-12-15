@@ -7,11 +7,11 @@
 
 **تطوير: scoroo | Windows | V0.7.16 – Easy Launch**
 
-[![تحميل البرنامج V0.7.16](https://img.shields.io/badge/Download-Easy%20Launch-orange?style=for-the-badge&logo=windows)](https://github.com/scoroo/Drift-Livery-Studio/releases/download/v0.7.16/SCOROO_Livery_Studio_v0.7.16_Easy_Launch.zip)
+[![تحميل البرنامج V0.7.16](https://img.shields.io/badge/Download-Easy%20Launch-orange?style=for-the-badge&logo=windows)](https://github.com/scoroo/SCOROO-Livery-Studio/releases/download/v0.7.16/SCOROO_Livery_Studio_v0.7.16_Easy_Launch.zip)
 
-**[اضغط هنا لتحميل البرنامج مباشرة (ZIP — 21.9 MiB)](https://github.com/scoroo/Drift-Livery-Studio/releases/download/v0.7.16/SCOROO_Livery_Studio_v0.7.16_Easy_Launch.zip)**
+**[اضغط هنا لتحميل البرنامج مباشرة (ZIP — 21.9 MiB)](https://github.com/scoroo/SCOROO-Livery-Studio/releases/download/v0.7.16/SCOROO_Livery_Studio_v0.7.16_Easy_Launch.zip)**
 
-[صفحة الإصدارات والتحديثات](https://github.com/scoroo/Drift-Livery-Studio/releases)
+[صفحة الإصدارات والتحديثات](https://github.com/scoroo/SCOROO-Livery-Studio/releases)
 
 </div>
 
