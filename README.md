@@ -4,11 +4,11 @@
 # Drift Livery Studio
 ### استوديو تصميم وتعديل سيارات أسيتو كورسا
 
-**تطوير: scoroo | Windows | V0.7.14**
+**تطوير: scoroo | Windows | V0.7.14 – Easy Launch**
 
-[![تحميل البرنامج V0.7.14](https://img.shields.io/badge/Download-v0.7.14-orange?style=for-the-badge&logo=windows)](https://github.com/scoroo/Drift-Livery-Studio/releases/download/v0.7.14/Drift_Livery_Studio_v0.7.14_GitHub_Final.zip)
+[![تحميل البرنامج V0.7.14](https://img.shields.io/badge/Download-Easy%20Launch-orange?style=for-the-badge&logo=windows)](https://github.com/scoroo/Drift-Livery-Studio/releases/download/v0.7.14/Drift_Livery_Studio_v0.7.14_Easy_Launch.zip)
 
-**[اضغط هنا لتحميل البرنامج مباشرة (ZIP — 22.6 MB)](https://github.com/scoroo/Drift-Livery-Studio/releases/download/v0.7.14/Drift_Livery_Studio_v0.7.14_GitHub_Final.zip)**
+**[اضغط هنا لتحميل البرنامج مباشرة (ZIP — 21.9 MiB)](https://github.com/scoroo/Drift-Livery-Studio/releases/download/v0.7.14/Drift_Livery_Studio_v0.7.14_Easy_Launch.zip)**
 
 [صفحة الإصدارات والتحديثات](https://github.com/scoroo/Drift-Livery-Studio/releases)
 
@@ -28,12 +28,25 @@
 
 ## طريقة التثبيت والتشغيل
 
-1. حمّل ملف ZIP من رابط التنزيل أعلاه، وليس خيار Code → Download ZIP؛ لأن الحزمة التشغيلية موجودة في Releases.
-2. فك ضغط الملف داخل مجلد مستقل خارج مجلد اللعبة.
-3. ثبّت Python إذا لم يكن مثبتًا.
-4. شغّل ملف `Start_Studio.bat` وانتظر اكتمال تثبيت المكتبات وفتح واجهة البرنامج في المتصفح.
-5. أبقِ نافذة التشغيل مفتوحة أثناء استخدام البرنامج.
-6. لإنشاء اختصار سطح المكتب بالأيقونة الخاصة بالبرنامج، شغّل `Create_Desktop_Shortcut.bat`.
+1. اضغط زر التنزيل البرتقالي أعلاه. لا تستخدم خيار Code → Download ZIP؛ لأنه ليس حزمة تشغيل البرنامج.
+2. اضغط بزر الفأرة الأيمن على ملف ZIP واختر **Extract All / استخراج الكل**.
+3. افتح مجلد `Drift Livery Studio` الناتج عن فك الضغط.
+4. ثبّت Python إذا لم يكن مثبتًا، مع تفعيل Add Python to PATH.
+5. **اضغط مرتين على أيقونة `Drift Livery Studio.exe`**. لا تحتاج إلى البحث عن ملف BAT.
+6. انتظر فتح البرنامج في المتصفح، واترك نافذة التشغيل مفتوحة أثناء استخدامه.
+
+ستجد في المجلد ثلاثة عناصر رئيسية:
+
+```text
+Drift Livery Studio/
+├── Drift Livery Studio.exe  ← ملف التشغيل
+├── READ ME - اقرأني.txt
+└── Studio/                 ← ملفات البرنامج (لا تحذفها ولا تنقلها)
+```
+
+لإنشاء اختصار على سطح المكتب، شغّل `Studio/Create_Desktop_Shortcut.bat`. ملف EXE هو مشغّل للبرنامج وليس مثبتًا مستقلًا؛ ما زال Python مطلوبًا، والملف غير موقّع رقميًا. احتفظ بمجلد Studio بجانبه.
+
+[تحميل الحزمة السابقة (لمن يحتاج النسخة القديمة)](https://github.com/scoroo/Drift-Livery-Studio/releases/download/v0.7.14/Drift_Livery_Studio_v0.7.14_GitHub_Final.zip).
 
 ## طريقة استخدام البرنامج
 
