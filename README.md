@@ -5,15 +5,21 @@
 ### 3D Livery & Material Editor for Assetto Corsa
 ### استوديو تصميم وتعديل سيارات أسيتو كورسا
 
-**تطوير: scoroo | Windows | V0.7.15 – Easy Launch**
+**تطوير: scoroo | Windows | V0.7.16 – Easy Launch**
 
-[![تحميل البرنامج V0.7.15](https://img.shields.io/badge/Download-Easy%20Launch-orange?style=for-the-badge&logo=windows)](https://github.com/scoroo/Drift-Livery-Studio/releases/download/v0.7.15/SCOROO_Livery_Studio_v0.7.15_Easy_Launch.zip)
+[![تحميل البرنامج V0.7.16](https://img.shields.io/badge/Download-Easy%20Launch-orange?style=for-the-badge&logo=windows)](https://github.com/scoroo/Drift-Livery-Studio/releases/download/v0.7.16/SCOROO_Livery_Studio_v0.7.16_Easy_Launch.zip)
 
-**[اضغط هنا لتحميل البرنامج مباشرة (ZIP — 21.9 MiB)](https://github.com/scoroo/Drift-Livery-Studio/releases/download/v0.7.15/SCOROO_Livery_Studio_v0.7.15_Easy_Launch.zip)**
+**[اضغط هنا لتحميل البرنامج مباشرة (ZIP — 21.9 MiB)](https://github.com/scoroo/Drift-Livery-Studio/releases/download/v0.7.16/SCOROO_Livery_Studio_v0.7.16_Easy_Launch.zip)**
 
 [صفحة الإصدارات والتحديثات](https://github.com/scoroo/Drift-Livery-Studio/releases)
 
 </div>
+
+## صور من البرنامج
+
+| استوديو الخامات | استوديو القطع ثلاثية الأبعاد |
+|:---:|:---:|
+| ![استوديو الخامات](branding/scoroo-material-studio.jpg) | ![استوديو القطع](branding/scoroo-parts-studio.jpg) |
 
 ## نبذة عن البرنامج
 
@@ -33,19 +39,20 @@
 2. اضغط بزر الفأرة الأيمن على ملف ZIP واختر **Extract All / استخراج الكل**.
 3. افتح مجلد `SCOROO Livery Studio` الناتج عن فك الضغط.
 4. ثبّت Python إذا لم يكن مثبتًا، مع تفعيل Add Python to PATH.
-5. **اضغط مرتين على أيقونة `SCOROO Livery Studio.exe`**. لا تحتاج إلى البحث عن ملف BAT.
+5. **اضغط مرتين على أيقونة `SCOROO Livery Studio.exe`** أو شغّل `Start SCOROO Livery Studio.bat` في المجلد الرئيسي.
 6. انتظر فتح البرنامج في المتصفح، واترك نافذة التشغيل مفتوحة أثناء استخدامه.
 
-ستجد في المجلد ثلاثة عناصر رئيسية:
+ستجد في المجلد أربعة عناصر رئيسية:
 
 ```text
 SCOROO Livery Studio/
 ├── SCOROO Livery Studio.exe  ← ملف التشغيل
+├── Start SCOROO Livery Studio.bat  ← ملف تشغيل بديل
 ├── READ ME - اقرأني.txt
 └── Studio/                 ← ملفات البرنامج (لا تحذفها ولا تنقلها)
 ```
 
-لإنشاء اختصار على سطح المكتب، شغّل `Studio/Create_Desktop_Shortcut.bat`. ملف EXE هو مشغّل للبرنامج وليس مثبتًا مستقلًا؛ ما زال Python مطلوبًا، والملف غير موقّع رقميًا. احتفظ بمجلد Studio بجانبه.
+لإنشاء اختصار على سطح المكتب، شغّل `Studio/Create_Desktop_Shortcut.bat`. ملف EXE هو مشغّل للبرنامج وليس مثبتًا مستقلًا؛ ما زال Python مطلوبًا، والملف غير موقّع رقميًا. افحص الحزمة ولا تتجاوز تحذيرات الحماية. احتفظ بمجلد Studio بجانبه.
 
 ## طريقة استخدام البرنامج
 
