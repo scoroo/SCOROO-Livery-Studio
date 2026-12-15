@@ -47,8 +47,6 @@ SCOROO Livery Studio/
 
 لإنشاء اختصار على سطح المكتب، شغّل `Studio/Create_Desktop_Shortcut.bat`. ملف EXE هو مشغّل للبرنامج وليس مثبتًا مستقلًا؛ ما زال Python مطلوبًا، والملف غير موقّع رقميًا. احتفظ بمجلد Studio بجانبه.
 
-[تحميل الحزمة السابقة (لمن يحتاج النسخة القديمة)](https://github.com/scoroo/Drift-Livery-Studio/releases/download/v0.7.14/Drift_Livery_Studio_v0.7.14_Easy_Launch.zip).
-
 ## طريقة استخدام البرنامج
 
 ### 1. استوديو السكنات (Livery Studio)
