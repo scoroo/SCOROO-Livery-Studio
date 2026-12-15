@@ -1,3 +1,5 @@
+<p align="center"><img src="branding/icon-preview.png" width="100" alt="Drift Livery Studio"></p>
+
 # Drift Livery Studio
 **Assetto Corsa · Windows · Local Edition · v0.7.14 (experimental)**
 
@@ -12,6 +14,12 @@ A bilingual local livery, material and static parts editor by **scoroo**. Design
 - Material Studio: extract/import maps, generate normals, use bundled procedural materials.
 - 3D Parts Studio: donor meshes, static OBJ/GLB, editable projects and experimental car-copy export.
 - Local decal library, custom fonts, undo/redo and independent skin export.
+
+## Screenshot
+
+![3D decal placement — development preview](docs/images/decal-preview.jpg)
+
+Actual development screenshot, shown at reduced resolution. Full screenshots are included in the prepared package.
 
 ## Windows setup (after the full package is uploaded)
 1. Download and extract the project outside the game folder.
