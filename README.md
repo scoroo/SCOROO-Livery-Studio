@@ -1,20 +1,23 @@
 <div align="center">
-<img src="branding/icon-preview.png" width="110" alt="Drift Livery Studio">
+<img src="branding/icon-preview.png" width="110" alt="SCOROO Livery Studio">
 
-# Drift Livery Studio
+# SCOROO Livery Studio
+### 3D Livery & Material Editor for Assetto Corsa
 ### استوديو تصميم وتعديل سيارات أسيتو كورسا
 
-**تطوير: scoroo | Windows | V0.7.14 – Easy Launch**
+**تطوير: scoroo | Windows | V0.7.15 – Easy Launch**
 
-[![تحميل البرنامج V0.7.14](https://img.shields.io/badge/Download-Easy%20Launch-orange?style=for-the-badge&logo=windows)](https://github.com/scoroo/Drift-Livery-Studio/releases/download/v0.7.14/Drift_Livery_Studio_v0.7.14_Easy_Launch.zip)
+[![تحميل البرنامج V0.7.15](https://img.shields.io/badge/Download-Easy%20Launch-orange?style=for-the-badge&logo=windows)](https://github.com/scoroo/Drift-Livery-Studio/releases/download/v0.7.15/SCOROO_Livery_Studio_v0.7.15_Easy_Launch.zip)
 
-**[اضغط هنا لتحميل البرنامج مباشرة (ZIP — 21.9 MiB)](https://github.com/scoroo/Drift-Livery-Studio/releases/download/v0.7.14/Drift_Livery_Studio_v0.7.14_Easy_Launch.zip)**
+**[اضغط هنا لتحميل البرنامج مباشرة (ZIP — 21.9 MiB)](https://github.com/scoroo/Drift-Livery-Studio/releases/download/v0.7.15/SCOROO_Livery_Studio_v0.7.15_Easy_Launch.zip)**
 
 [صفحة الإصدارات والتحديثات](https://github.com/scoroo/Drift-Livery-Studio/releases)
 
 </div>
 
 ## نبذة عن البرنامج
+
+الاسم الرسمي الجديد للبرنامج هو **SCOROO Livery Studio** (سابقًا Drift Livery Studio). تم الحفاظ على مكتبة المستخدم وصيغة المشاريع القديمة.
 
 برنامج محلي لتصميم سكنات سيارات Assetto Corsa وتعديل خاماتها وقطعها عبر واجهة ثلاثية الأبعاد، يدعم اللغتين العربية والإنجليزية. يتيح إنشاء سكن مستقل دون استبدال السكن الأصلي للسيارة.
 
@@ -30,23 +33,23 @@
 
 1. اضغط زر التنزيل البرتقالي أعلاه. لا تستخدم خيار Code → Download ZIP؛ لأنه ليس حزمة تشغيل البرنامج.
 2. اضغط بزر الفأرة الأيمن على ملف ZIP واختر **Extract All / استخراج الكل**.
-3. افتح مجلد `Drift Livery Studio` الناتج عن فك الضغط.
+3. افتح مجلد `SCOROO Livery Studio` الناتج عن فك الضغط.
 4. ثبّت Python إذا لم يكن مثبتًا، مع تفعيل Add Python to PATH.
-5. **اضغط مرتين على أيقونة `Drift Livery Studio.exe`**. لا تحتاج إلى البحث عن ملف BAT.
+5. **اضغط مرتين على أيقونة `SCOROO Livery Studio.exe`**. لا تحتاج إلى البحث عن ملف BAT.
 6. انتظر فتح البرنامج في المتصفح، واترك نافذة التشغيل مفتوحة أثناء استخدامه.
 
 ستجد في المجلد ثلاثة عناصر رئيسية:
 
 ```text
-Drift Livery Studio/
-├── Drift Livery Studio.exe  ← ملف التشغيل
+SCOROO Livery Studio/
+├── SCOROO Livery Studio.exe  ← ملف التشغيل
 ├── READ ME - اقرأني.txt
 └── Studio/                 ← ملفات البرنامج (لا تحذفها ولا تنقلها)
 ```
 
 لإنشاء اختصار على سطح المكتب، شغّل `Studio/Create_Desktop_Shortcut.bat`. ملف EXE هو مشغّل للبرنامج وليس مثبتًا مستقلًا؛ ما زال Python مطلوبًا، والملف غير موقّع رقميًا. احتفظ بمجلد Studio بجانبه.
 
-[تحميل الحزمة السابقة (لمن يحتاج النسخة القديمة)](https://github.com/scoroo/Drift-Livery-Studio/releases/download/v0.7.14/Drift_Livery_Studio_v0.7.14_GitHub_Final.zip).
+[تحميل الحزمة السابقة (لمن يحتاج النسخة القديمة)](https://github.com/scoroo/Drift-Livery-Studio/releases/download/v0.7.14/Drift_Livery_Studio_v0.7.14_Easy_Launch.zip).
 
 ## طريقة استخدام البرنامج
 
