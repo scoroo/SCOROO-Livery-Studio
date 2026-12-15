@@ -1,44 +1,82 @@
-<p align="center"><img src="branding/icon-preview.png" width="100" alt="Drift Livery Studio"></p>
+<div align="center">
+<img src="branding/icon-preview.png" width="110" alt="Drift Livery Studio">
 
 # Drift Livery Studio
-**Assetto Corsa · Windows · Local Edition · v0.7.14 (experimental)**
+### استوديو تصميم وتعديل سيارات أسيتو كورسا
 
-A bilingual local livery, material and static parts editor by **scoroo**. Design directly on a 3D car or its UV map and export new skins without overwriting the originals.
+**تطوير: scoroo | Windows | V0.7.14**
 
-> Repository setup in progress: this documentation is available now. The full v0.7.14 program and bundled assets must still be uploaded before Code → Download ZIP provides a runnable application.
+[![تحميل البرنامج V0.7.14](https://img.shields.io/badge/Download-v0.7.14-orange?style=for-the-badge&logo=windows)](https://github.com/scoroo/Drift-Livery-Studio/releases/download/v0.7.14/Drift_Livery_Studio_v0.7.14_GitHub_Final.zip)
 
-## Features
-- 3D showroom, UV editor, part/group selection, hide, isolate and explode.
-- Editable decals, text, Oman plates, flags, graphics and color-only livery presets.
-- Continuous multi-part projection; exterior-only targeting by default; shared UV warnings; background computation with progress and cancellation.
-- Material Studio: extract/import maps, generate normals, use bundled procedural materials.
-- 3D Parts Studio: donor meshes, static OBJ/GLB, editable projects and experimental car-copy export.
-- Local decal library, custom fonts, undo/redo and independent skin export.
+**[اضغط هنا لتحميل البرنامج مباشرة (ZIP — 22.6 MB)](https://github.com/scoroo/Drift-Livery-Studio/releases/download/v0.7.14/Drift_Livery_Studio_v0.7.14_GitHub_Final.zip)**
 
-## Windows setup (after the full package is uploaded)
-1. Download and extract the project outside the game folder.
-2. Install [Python 3.11 or 3.12 (64-bit)](https://www.python.org/downloads/windows/) with Python on PATH. Use Edge or Chrome with hardware acceleration.
-3. Run `Start_Studio.bat`. The first launch installs Pillow and numpy into a local virtual environment; internet access is required. Keep the console open.
-4. Run `Create_Desktop_Shortcut.bat` to create the branded desktop shortcut.
-5. Scan `assettocorsa/content/cars`, choose a car and its base skin, and load it.
+[صفحة الإصدارات والتحديثات](https://github.com/scoroo/Drift-Livery-Studio/releases)
 
-## Workflow
-- Select a part or a group; position decals in 3D and apply projection. Inspect shared UV warnings before accepting. Start with 2K decal resolution.
-- Use Ready Liveries for editable color-only templates, and the UV editor for precision.
-- Save a project before experimenting; export a new skin, then refresh Content Manager.
-- Material Studio: pick a part, choose a material set, adjust repeat and normal strength, and apply compatible maps.
-- Parts Studio: extract or import static meshes, transform them and save your parts project. Experimental car-copy export needs unpacked `data`, a new car ID and manual in-game testing.
+</div>
 
-## العربية
-برنامج محلي لتصميم سكنات أسيتو كورسا وتعديل الخامات والقطع، بواجهة عربية وإنجليزية.
+## نبذة عن البرنامج
 
-بعد رفع الحزمة الكاملة: فك الضغط وثبّت Python ثم شغّل Start_Studio.bat. لإنشاء اختصار سطح المكتب بالأيقونة الخاصة شغّل Create_Desktop_Shortcut.bat. اختر مجلد سيارات اللعبة، وحدد السيارة والسكن. حدد القطع التي تريدها ثم أضف الملصقات والكتابات واحفظ المشروع وصدّر سكنًا جديدًا. استخدم دقة 2K أثناء التصميم. تصدير سيارة معدلة ميزة تجريبية تحتاج اختبارًا داخل اللعبة.
+برنامج محلي لتصميم سكنات سيارات Assetto Corsa وتعديل خاماتها وقطعها عبر واجهة ثلاثية الأبعاد، يدعم اللغتين العربية والإنجليزية. يتيح إنشاء سكن مستقل دون استبدال السكن الأصلي للسيارة.
 
-## Known limitations
-- Shared UV pixels cannot hold independent designs without modifying the model. Exterior classification depends partly on mesh/material names.
-- WebGL2 preview differs from game shaders. Bundled materials are procedural, not photographic; true chrome reflection and per-decal emboss are not implemented.
-- Car-copy export is experimental: original physics are retained; verify sound, animation, collisions, LOD and dash camera.
-- No support for bypassing encrypted models. No claim of certified in-game compatibility.
+## متطلبات التشغيل
 
-## Credits and rights
-Not affiliated with Kunos Simulazioni or any displayed brand. Review third-party asset redistribution rights before uploading them to this public repository. No software license has been assigned on behalf of the owner. Do not commit personal libraries, source cars, game files or user projects.
+- نظام Windows.
+- لعبة Assetto Corsa مثبتة على الكمبيوتر.
+- [Python 3.11 أو 3.12 بنسخة 64-bit](https://www.python.org/downloads/windows/)؛ فعّل خيار **Add Python to PATH** عند التثبيت.
+- متصفح Chrome أو Microsoft Edge يدعم WebGL2، مع تفعيل تسريع الرسومات.
+- اتصال بالإنترنت عند التشغيل الأول لتثبيت المكتبات اللازمة.
+
+## طريقة التثبيت والتشغيل
+
+1. حمّل ملف ZIP من رابط التنزيل أعلاه، وليس خيار Code → Download ZIP؛ لأن الحزمة التشغيلية موجودة في Releases.
+2. فك ضغط الملف داخل مجلد مستقل خارج مجلد اللعبة.
+3. ثبّت Python إذا لم يكن مثبتًا.
+4. شغّل ملف `Start_Studio.bat` وانتظر اكتمال تثبيت المكتبات وفتح واجهة البرنامج في المتصفح.
+5. أبقِ نافذة التشغيل مفتوحة أثناء استخدام البرنامج.
+6. لإنشاء اختصار سطح المكتب بالأيقونة الخاصة بالبرنامج، شغّل `Create_Desktop_Shortcut.bat`.
+
+## طريقة استخدام البرنامج
+
+### 1. استوديو السكنات (Livery Studio)
+
+- حدد مسار مجلد سيارات اللعبة `assettocorsa/content/cars`، ثم اختر السيارة والسكن الأساسي واضغط تحميل السيارة.
+- اختر قطعة واحدة أو حدد مجموعة قطع بالنقر على المجسم.
+- غيّر الألوان أو اختر قالب سكن جاهزًا بدون كتابة، وأضف الشعارات والصور والأرقام والنصوص.
+- استخدم مكتبة الملصقات والأعلام ولوحات الأرقام العُمانية، أو استورد صورك وخطوطك الخاصة.
+- حرّك الملصق وكبّره ودوّره في العرض ثلاثي الأبعاد، ثم اضغط تطبيق الإسقاط.
+- للتصاميم الجانبية الكبيرة اختر نطاق الهيكل الخارجي، أو حدد مجموعة القطع المطلوبة يدويًا.
+- استخدم دقة 2048 أثناء التصميم لتخفيف عبء الحساب، وارفع دقة التصدير عند الحاجة.
+- احفظ مشروعك، ثم صدّر السكن باسم جديد وحدّث قائمة السكنات في Content Manager.
+
+### 2. استوديو الخامات (Material Studio)
+
+- حدد القطعة المطلوبة مباشرة من المجسم.
+- استعرض خرائط اللون والبروز والانعكاس الخاصة بالخامة.
+- اختر خامة من المكتبة، أو استورد الخرائط الخاصة بك، أو استخرج خامة من سيارة أخرى.
+- تحكم في تكرار النقشة وقوة البروز وطبّق الخرائط المتوافقة مع شيدر القطعة.
+- انتبه عند تعديل خامات تستخدمها عدة قطع مشتركة.
+
+### 3. استوديو القطع (3D Parts Studio)
+
+- اختر السيارة المانحة واستخرج القطع الثابتة إلى المكتبة.
+- أضف القطع إلى السيارة المستهدفة وتحكم بموقعها ودورانها وحجمها.
+- احفظ مشروع القطع أو صدّر المجسم بصيغة GLB.
+- يمكنك تصدير نسخة تجريبية مستقلة من السيارة المعدلة بمعرّف جديد، مع الاحتفاظ ببيانات السيارة الأصلية. يتطلب ذلك مجلد `data` مفكوكًا واختبار السيارة داخل اللعبة.
+
+## أهم المميزات
+
+- عرض ثلاثي الأبعاد ومحرر UV.
+- تحديد القطع والمجموعات وعزلها وتفكيك المجسم.
+- طبقات ملصقات ونصوص قابلة للتعديل والحذف.
+- إسقاط متصل عبر عدة قطع وخامات مع مؤشر تقدم وإلغاء.
+- قوالب سكنات ورسومات وأعلام وملصقات مدمجة.
+- مكتبة خامات واستخراج خرائط وتوليد Normal Map.
+- حفظ المشاريع وتصدير سكنات مستقلة.
+
+## ملاحظات مهمة
+
+هذا الإصدار تجريبي. تختلف خرائط UV والشيدرات بين السيارات، وقد يؤدي تعديل بكسلات UV المشتركة إلى التأثير على أكثر من قطعة. الخامات المرفقة مولّدة رقميًا، والكروم المرآتي والتحكم المستقل ببروز كل ملصق غير مكتملين. تصدير السيارات المعدلة يحتاج اختبار الصوت والحركات والتصادمات والكاميرات داخل اللعبة. لا يدعم البرنامج تجاوز تشفير المجسمات.
+
+البرنامج غير تابع لشركة Kunos Simulazioni. الشعارات والخامات الخارجية تخضع لحقوق أصحابها، وعلى المستخدم مراعاة حقوق الاستخدام والتوزيع.
+
+**تطوير: scoroo**
